@@ -1,7 +1,16 @@
 SistemaCitasMedicas
 │
 ├── src
-├── docs
+│   ├── model
+│   ├── controller
+│   ├── view
+│
 ├── database
+│   └── script.sql
+│
+├── docs
+│   ├── diagrama-casos-uso.png
+│   ├── diagrama-clases.png
+│
 ├── README.md
 └── .gitignore
